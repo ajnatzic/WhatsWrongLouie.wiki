@@ -3,16 +3,16 @@
 **Tyler H**: Tyler is a Computer Science major that has interests in Web Development and Network Engineering. He is pursuing opportunities in multiple fields of computing such as IT, Web Development, and Software Development. Due to past education and experience in engineering and computing, Tyler is well rounded in multiple languages such as C/C++, Java, and Python and is familiar with multiple tools and processes used in project development. Tyler also has internship experience at TurnKey Network Solutions as an IT Admin and a Field Engineer, and has also been a tutor for Computer Science courses at Grand Valley State University.
 
 **Dillon V**:
-Computer Science Major graduating at the end of December. He has experience in different languages such as Python, C/C++, Java, and HTML. Dillon has had two interships, both involving more of a support role between developers and customer. He has experience in web design, back end scripting and API interactions. He is currently studying data management and UX design.
+Computer Science Major graduating at the end of December. He has experience in different languages such as Python, C/C++, Java, and HTML. Dillon has had two internships, both involving more of a support role between developers and customers. He has experience in web design, back end scripting and API interactions. He is currently studying data management and UX design.
 
-**AJ N**:
+**AJ N**: A Computer Science major graduating in May (minus the summer internship), AJ has a passion for web development and making UIs that are just simple for the user. He has made 4 websites, 3 of those being built for a company he works for, the other being his portfolio website [ajnatzic.com](https://ajnatzic.com/). He hates clunky user interfaces and wants to fix everything wrong with them. AJ also took an internship after his junior year at a company called IEE Sensing. Sadly, this opportunity came too late in the summer for it to count as an internship for GVSU. Despite this, AJ took the internship at IEE anyway for experience (and fun) and learned how to build pretty websites and how to connect a database to a website. AJ has used many different languages and always tries to learn a new language or skill whenever he can. His skills in no particular order are Java, Python, HTML, Javascript, CSS, C, PHP, SQL, Web Design, Databases, Desktop apps, Laravel, and more. Recently, AJ has been interested in React/React Native and building phone apps.
 
 ### **Anticipation of Growth Areas**
 **Tyler H**: Tyler currently has little knowledge in the Web Development field, but plans to gain experience by using the synergy of taking a Web Development course and applying that knowledge to the project. Tyler hopes to gain familiarity with tools used in back end Web Development and front end UI development.
 
-**Dillon V**: Dillon anticipates growing in UX development. This project is a good oppurtunity to practice good UX techniques that makes a project fun and easy to use. He also hopes to learn more about web-to-mobile interactions with this project.
+**Dillon V**: Dillon anticipates growing in UX development. This project is a good opportunity to practice good UX techniques that makes a project fun and easy to use. He also hopes to learn more about web-to-mobile interactions with this project.
 
-**AJ N**:
+**AJ N**: AJ hopes that he can continue to learn more about Web Development. Learning how to write a phone app would be great too, however, it looks like this project may be heading towards a more online (website) approach (which makes sense, given the specifications). Overall, AJ hopes that he can continue to improve his UX design philosophies and by the end of the course be able to build a simple UI that will be easy for anyone to use. 
 
 # **Project Description**
 ### **Background**
