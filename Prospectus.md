@@ -20,6 +20,7 @@ Computer Science Major graduating at the end of December. He has experience in d
 ### **Description of Intended Features/Backlog**
 
 ### **Anticipation Platform/Tooling**
+* We will use MongoDB to store email addresses, user profiles, and saving varied user states. 
 
 # **Relevant Ethical Principles**
 * **1.01.** Accept full responsibility for their own work.
