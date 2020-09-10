@@ -22,14 +22,14 @@ Computer Science Major graduating at the end of December. He has experience in d
 ### **Anticipation Platform/Tooling**
 
 # **Relevant Ethical Principles**
-* 1.01. Accept full responsibility for their own work.
-* 1.03. Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish the quality of life, diminish privacy or harm the environment. The ultimate effect of the work should be to the public good.
-* 1.07. Consider issues of physical disabilities, allocation of resources, economic disadvantage, and other factors that can diminish access to the benefits of the software.
-* 1.08. Be encouraged to volunteer professional skills to good causes and contribute to public education concerning the discipline.
-* 3.02. Ensure proper and achievable goals and objectives for any project on which we work or propose.
-* 3.07. Strive to fully understand the specifications for software on which we work.
-* 3.12. Work to develop software and related documents that respect the privacy of those who will be affected by that software.
-* 3.13. Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized
-* 8.08. Professional Software Engineers should not influence others to undertake any action that involves a breach of this Code.
-* 8.09. Recognize that personal violations of this Code are inconsistent with being a professional software engineer.
+* **1.01.** Accept full responsibility for their own work.
+* **1.03.** Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish the quality of life, diminish privacy or harm the environment. The ultimate effect of the work should be to the public good.
+* **1.07.** Consider issues of physical disabilities, allocation of resources, economic disadvantage, and other factors that can diminish access to the benefits of the software.
+* **1.08.** Be encouraged to volunteer professional skills to good causes and contribute to public education concerning the discipline.
+* **3.02.** Ensure proper and achievable goals and objectives for any project on which we work or propose.
+* **3.07.** Strive to fully understand the specifications for software on which we work.
+* **3.12.** Work to develop software and related documents that respect the privacy of those who will be affected by that software.
+* **3.13.** Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized
+* **8.08.** Professional Software Engineers should not influence others to undertake any action that involves a breach of this Code.
+* **8.09.** Recognize that personal violations of this Code are inconsistent with being a professional software engineer.
 
