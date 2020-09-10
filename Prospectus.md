@@ -16,6 +16,7 @@ Computer Science Major graduating at the end of December. He has experience in d
 
 # **Project Description**
 ### **Background**
+The GVSU Athletics Training Program is looking to reinforce course material through a "Tamagotchi" like educational game that focuses on injury evaluation and diagnosis processes. The goal is to refine the user's thought process to make them more efficient at evaluating various injury types by using realistic injury scenarios and applying the HOPRS (History, Observation, Palpation, Range of Motion, Special Tests) format of injury evaluation. Following the format correctly or incorrectly would respectively lead to helping or harming the avatar.
 
 ### **Description of Intended Features/Backlog**
 1. Students should be able to identify injuries easily using the HOPRS method after playing this game.
