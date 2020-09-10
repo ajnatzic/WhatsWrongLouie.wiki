@@ -18,6 +18,12 @@ Computer Science Major graduating at the end of December. He has experience in d
 ### **Background**
 
 ### **Description of Intended Features/Backlog**
+1. Students should be able to identify injuries easily using the HOPRS method after playing this game.
+2. Professors should be able to change the state of fake patients in the game. By doing this they are able to test their students for any injury that they have learned about in class. 
+3. In this app, we envision having 3 modes, intro classwork, MAT classwork (experts), and possibly free play. 
+4. Intro classwork mode will act as a beginner mode, notifying students immediately if they make a mistake with a red "X" in that category. 
+5. MAT classwork mode for more experienced students will be more of a "test" for students. 
+6. Free play mode will allow students to practice their athletic injury knowledge in their free time. 
 
 ### **Anticipation Platform/Tooling**
 * We will use MongoDB to store email addresses, user profiles, and saving varied user states. 
