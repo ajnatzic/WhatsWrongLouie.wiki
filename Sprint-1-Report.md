@@ -36,7 +36,7 @@ Now that Dillon does not have to focus on creating powerpoints for the sponsors,
 AJ believes that throughout the entirety of sprint 1 we have set ourselves up for success. However, all we have right now is a strong plan. We need to execute this plan as soon as possible. AJ believes that his team members understand this too, and he believes they too realize that we have a lot of work ahead of us for this project to work. For sprint 2, we need to focus more on doing actual programming and sticking to the plan that we have outlined in the feasibility report and this series of sprint meetings.
 
 ## Update of Burndown Chart
-
+![](https://drive.google.com/drive/u/1/folders/0AFNLBNcGkcCsUk9PVA)
 ## Teamwork Reflections
 
 Tyler believes that communication and team effort are great so far. Despite missing some work days (due to his wisdom teeth removal,) Tyler is confident that he and his team will maintain completing tasks before deadlines. Now that a large portion of the research is completed, Tyler would like to see the burndown chart look more refined in future sprints.
