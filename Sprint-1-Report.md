@@ -40,6 +40,15 @@ AJ believes that throughout the entirety of sprint 1 we have set ourselves up fo
 
 As seen in the burndown chart, the team did well at making sure tasks were completed in a timely manner. You then see in the second half of the graph it looks like the team was behind on some issues, but rest assured all assignments were completed before the Sprint 1 deadline. The team simply forgot to update issues within ZenHub to reflect our progression accurately. Team GV Athletic Training will be more active on ZenHub to ensure the burndown chart displays a more accurate model of the Sprint.
 
+Issues Modified for Sprint 2:
+* Test Database Creation
+
+Issues Created for Sprint 2:
+* Production Database Creation
+* User Front End Development
+* Super User Front End Development
+* Database Integration
+
 ## Teamwork Reflections
 
 Tyler believes that communication and team effort are great so far. Despite missing some work days (due to his wisdom teeth removal,) Tyler is confident that he and his team will maintain completing tasks before deadlines. Now that a large portion of the research is completed, Tyler would like to see the burndown chart look more refined in future sprints.
