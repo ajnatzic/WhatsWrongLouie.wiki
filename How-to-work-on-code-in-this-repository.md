@@ -1,4 +1,5 @@
-* When working on any branch, pull often from dev to obtain the latest code and prevent merge conflicts in the future. 
+* When working on any branch, pull often from dev.
+  * This prevents merge conflicts in the future
 
 How to pull the latest code from dev onto any branch:
 1. `git checkout <BRANCH>`  **switch to whichever branch you want to work on (feat, enhance, docs, bug, or dev itself)**
