@@ -1,4 +1,4 @@
-* When working on any branch, pull often from dev.
+* When working on any branch, pull often from dev
   * This prevents merge conflicts in the future
 
 How to pull the latest code from dev onto any branch:
