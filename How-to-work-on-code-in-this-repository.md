@@ -8,4 +8,4 @@ How to pull the latest code from dev onto any branch:
 
 A faster way to do the above:
 1. `git checkout <BRANCH>`  
-2. `git pull origin dev` **replace dev with whichever branch you want to pull the latest code from**
+2. `git pull origin <BRANCH>` **replace <BRANCH> with whichever branch you want to pull the latest code from**
