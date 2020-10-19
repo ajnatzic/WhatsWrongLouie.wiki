@@ -28,6 +28,8 @@ AJ will develop the front-end of the Athlete side of the project solely in React
 ## Update of Burndown Chart
 ![Burndown Chart](https://github.com/ajnatzic/WhatsWrongLouie/blob/bug/Sprint2_BDChart.PNG)
 
+As represented by the burndown chart, the first week composed of completing some small issues that made up our basic athlete creation milestone. After that milestone was completed that opened up availability for the team to start working on other issues such as working on connecting the full stack and testing athlete creation and storing athletes in the database.
+
 Issues Modified for Sprint 3:
 
 Issue #23: https://github.com/ajnatzic/WhatsWrongLouie/issues/23 **Athlete Front-end** The Google Sign-In API implementation took longer than expected. This delayed the creation of the athlete front-end screens.
