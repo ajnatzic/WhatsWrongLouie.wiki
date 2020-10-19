@@ -7,11 +7,17 @@ The GV Athletic Training team's second sprint was much more frontloaded compared
 ## Progress Reflection
 Tyler had to put in some hours continuing to learn Node JS, along with restructuring the MongoDB implementation to work with Mongoose, a MongoDB tool that helps link front end interaction with database storage. Thankfully he has figured out how to connect the full stack to make sure we can get user input to the database, and vice versa. Using the techniques implemented for creating a athlete and storing it in the athlete collection in the database, Tyler is confident that he will be able to implement similar functionality for the rest of the database to ensure that data is flowing in and out of the database for the application's needs. Tyler does wish that there was more of the user front end done so that he can work ahead and expand on connecting the front end to the back end, but doesn't blame anyone for this due to midterm week lining up with the end of the Sprint. 
 
+Dillon spent all of his time learning and using React and Bootstrap to create a front end for the Super User side and creating the test database. While half of the time was implementing React to make a interactive website for the professors to use,  the other half was learning React by reading documentation in both React and Bootstrap. The second sprint may have been a over-ambitious as I believe the team may have been overconfident with their familiarity with React and Bootstrap. The rest of my time was filling out the test database, making sure we have a place to store data when we need it. An ER diagram was designed so the team can better understand how the different data structures interact with each other.
+
 ## Problems Encountered
 For Tyler, there was initially a problem getting MongoDB to play nice with HTML. For security reasons the Athlete Creation HTML wouldn't allow MongoDB to be implemented. HTML throws warnings/errors when a database is potentially exposed in the file. Because of this Tyler had to find a way to separate data gathering and data showing aspects of the stack. Tyler solved this problem by implementing Mongoose. Mongoose is a MongoDB tool that, when paired with Express, helps establish the connection between getting data from the front end and storing that data in the database. Tyler had to restructure the MongoDB functions created in sprint 1 to work with Mongoose, which thankfully didn't take much time. 
 
+Dillon believes that the biggest problems encountered for this sprint was time management. The team worked a decent amount of time on the project but were pulled away by other classes. The other problem was learning React and Bootstrap. When the team first created the sprint, they were under the impression that programming in React would be easier than discovered. This problem should be solved after midterms have passed and the team as a whole has time to dedicate itself to the project. 
+
 ## Projected Progress
 Tyler thinks the velocity of progress in Sprint 3 will be similar to or better than it was with Sprint 2. Now that Exams and larger deadlines are out of the way for a while, he thinks more effort will be focused on achieving goals in the project. Tyler views Sprint 3 as another larger sprint because of the amount of work that still needs to be done as a whole. Linking as much of the user interface to the Database as early as possible is a big goal Tyler wants to achieve. This way more time can be spent testing interactions and working on the gamification of the application. 
+
+Dillon is ready to put in the hours and get all the code done. The techniques and discoveries made during Sprint 2 will make it much easier to find proper documentation for website design. Sprint 2 turned out to be more of learning curve than expected or planned. With the foundation being laid out, Dillon believes that the next sprint will be important for connecting all the pieces that have been created together. Sprint 3 will be a large sprint as most functionality is still missing on the project.
 
 ## Update of Burndown Chart
 
@@ -24,5 +30,7 @@ Issues Created for Sprint 2:
 
 ## Teamwork Reflections
 Tyler is still confident in his team and trusts that they will continue to pull their weight in regards to the objectives of the sprint. He understands that Midterm week was a busy time for everyone, and doesn't blame his team if certain objectives weren't met. Tyler noticed there was a slight miscommunication between how the front end was going to be created, and plans to encourage more time spent working as a group instead of soloing objectives to prevent hiccups from happening again. 
+
+Dillon would like to see more cohesion in the future of this project. Granted, this sprint was initially designed for each team member to do there own individual work and then for their work to be merged together once the foundation. However, this resulted in confusion and disorganization. However, nothing made will go to waste and can be repurposed. For the next sprint, the team will communicate more about what they are working on and how it will all integrate together.
 
 ## Conclusion
