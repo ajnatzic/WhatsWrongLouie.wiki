@@ -30,11 +30,11 @@ AJ will develop the front-end of the Athlete side of the project solely in React
 
 Issues Modified for Sprint 3:
 
-[https://github.com/ajnatzic/WhatsWrongLouie/issues/23](Issue #23) The Google Sign-In API implementation took longer than expected. This delayed the creation of the athlete front-end screens.
+Issue #23: https://github.com/ajnatzic/WhatsWrongLouie/issues/23 **Athlete Front-end** The Google Sign-In API implementation took longer than expected. This delayed the creation of the athlete front-end screens.
 
 Issues Created for Sprint 3:
-- All treatment functionality should be implemented, and it should follow the HOPRS method
-- Finalize medical situations, all medical situations should be implemented into MongoDB at this point
+- Issue #43: https://github.com/ajnatzic/WhatsWrongLouie/issues/43 All treatment functionality should be implemented, and it should follow the HOPRS method
+- Issue #44: https://github.com/ajnatzic/WhatsWrongLouie/issues/44 Finalize medical situations, all medical situations should be implemented into MongoDB at this point
 
 
 
