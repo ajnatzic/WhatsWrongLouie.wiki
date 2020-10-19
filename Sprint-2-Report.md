@@ -26,7 +26,7 @@ Dillon is ready to put in the hours and get all the code done. The techniques an
 AJ will develop the front-end of the Athlete side of the project solely in React with the help of Dillon, as planned. Now that AJ understands React concepts more clearly, he believes that he can now confidently work with Dillon to develop the front-end of the Athlete screens. Also, getting Google Sign-In data to work with Tyler's MongoDB database will be a big goal for Sprint 3. 
 
 ## Update of Burndown Chart
-
+![Burndown Chart](https://github.com/ajnatzic/WhatsWrongLouie/blob/bug/Sprint2_BDChart.PNG)
 
 Issues Modified for Sprint 2:
 
