@@ -48,3 +48,5 @@ Dillon would like to see more cohesion in the future of this project. Granted, t
 In the future, AJ will alert the team earlier in the Sprint if he is having issues with parts of the project. AJ understands that since we are a team of 3, it is important to bring up issues that we are having early on. For Sprint 3, AJ will manage his time better and focus more on programming, rather than project management. 
 
 ## Conclusion
+
+In conclusion, we overestimated the amount we would be able to do in Sprint 2 due lacking knowledge in areas like React and having midterm week lining up with the second half of the Sprint created some issues. The team plans to make the most of their free time in Sprint 3 to make sure most or all of the user interface is created and linked with the rest of the stack.
