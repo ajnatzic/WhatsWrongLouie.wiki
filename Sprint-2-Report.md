@@ -28,10 +28,14 @@ AJ will develop the front-end of the Athlete side of the project solely in React
 ## Update of Burndown Chart
 ![Burndown Chart](https://github.com/ajnatzic/WhatsWrongLouie/blob/bug/Sprint2_BDChart.PNG)
 
-Issues Modified for Sprint 2:
+Issues Modified for Sprint 3:
 
+[https://github.com/ajnatzic/WhatsWrongLouie/issues/23](Issue #23) The Google Sign-In API implementation took longer than expected. This delayed the creation of the athlete front-end screens.
 
-Issues Created for Sprint 2:
+Issues Created for Sprint 3:
+- All treatment functionality should be implemented, and it should follow the HOPRS method
+- Finalize medical situations, all medical situations should be implemented into MongoDB at this point
+
 
 
 ## Teamwork Reflections
