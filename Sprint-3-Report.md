@@ -27,7 +27,9 @@ Because the project is so front loaded, Dillon things the team is technically be
 AJ has created and designed the front-end to look as close to Dillon's Powerpoint as possible. However, the navigation buttons do not do anything yet in the back-end. AJ may need help from Dillon for connecting the navigational buttons to the back-end so that the user screens can be clicked through. In addition, AJ is hoping to add some icons to the front-end for these navigational buttons (for example, the back button should be an arrow, not just labeled "back"). AJ will also work with Tyler and help him connect his back-end database to his user front-end.
 
 ## Update of Burndown Chart
-![Burndown Chart](https://github.com/ajnatzic/WhatsWrongLouie/blob/bug/Sprint3_BDReport.PNG)
+![Burndown Chart](https://github.com/ajnatzic/WhatsWrongLouie/blob/master/Sprint3_BDReport.PNG)
+
+The first tick down in the burndown chart represents when we reorganized the file directory for the repository. This was a big step in getting the super-user side of the application to run on everyone's local environment. The last tick down in the burndown chart is when the Athlete screens were finalized and pushed to the master branch. For next sprint, we are going to create more issues so that the burndown chart looks better for when we present to the class. 
 
 Issues Modified for Sprint 4:
 
