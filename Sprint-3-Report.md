@@ -43,5 +43,6 @@ Tyler has been keeping up with informing his team on his progress, and often ask
 
 Dillon believes that it is within the team’s best interest to start working together at this point in the project. The team needs to move past the research phase and start creating product. Dillon does feel like that inability to meet due to the current pandemic has made it harder to communicate. Certain situations would be easier to resolve in person. He still has faith that the team is working their hardest and putting in their best effort to get as much production does as possible.
 
+AJ believes that communication between the team is essential for this next sprint. Now that the front-end screens look good on mobile and web, it is important that we focus on connecting the front-end to the back-end for the user side of the application. It is clear that everyone on the team is on the same page for priorities, and we all want to get the basic functionality of the application working for this next sprint.
 
 ## Conclusion
