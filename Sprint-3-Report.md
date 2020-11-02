@@ -50,6 +50,10 @@ Issues Created for Sprint 4:
 
 #53 Re-implement Google Sign-In on user-side front-end. Make the sign-ins work with the MongoDB database
 
+#54 Add navigation button functionality. 
+
+#55 Add example References and settings screen.
+
 
 ## Teamwork Reflections
 Tyler has been keeping up with informing his team on his progress, and often asks the team what their plans for progress are. However, he has noticed that communication between the team could be better. Keeping everyone updated with progress and schedules would allow the team to plan ahead and work together towards completing necessary tasks. Tyler plans to continue encouraging communication and offering help.  
