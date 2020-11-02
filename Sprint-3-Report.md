@@ -9,16 +9,22 @@ Tyler's primary goal was working on the back end to make sure the MERN stack wou
 
 Dillon spent his time creating more content for the super user side of the application. He focused on creating tables that would be easy for Tyler to import data into by simply importing an object close to a JSON. These tables are easily to sort and look through different data. To make sure this was testable, Dillon filled the database with test data. After Tyler connected the data to the page, the test data can be displayed and sorted on the tables. Dillon also spent time determining how image mapping will be used and working with Tyler about how data will be processed.
 
+AJ's primary goal was creating the athlete screens on the front-end in React, and making sure that all of these screens formatted nicely on mobile. AJ completed the design of all of the athlete screens, and they look very similar to the PowerPoint designs created by Dillon, with some minor changes to make it look better on a phone screen. All the screens include a `<form>`, with `<input>` tags. AJ hopes this will make Tyler's job easier of hooking up his database work to the back-end. AJ believes that taking time to learn bootstrap paid off, as now the screens look good on both mobile and web.
+
+
 ## Problems Encountered
 For Tyler, figuring out how to fully unify the MERN stack was challenging. Diving into the topic with very little knowledge of React or Routes and HTTP Requests made it very confusing at first. Tyler read a guide and watched videos on the MERN stack to better understand how everything connected and eventually figured out how to get input from the React frontend to the backend, and ultimately to the database. Now that he has at least one working example in our project, Tyler is confident he can apply the same methods for the rest of the front end. 
 
 The biggest problem that Dillon has encountered is determining how athlete customization will work. Acquiring and retrieving the data is the easy part but finding a React component that can help display a customized character is a little bit harder to determine. Once this is determined, using the athlete will be easier due to image mapping and interaction. Building a character may require building custom assets to fit our sponsors requirements but also might be outside the scope of the project.
 
+The biggest issues AJ encountered was getting the screens to look good on mobile and getting React to play nice with Bootstrap. Once AJ found out how to adjust the main screen `<div>` size to the size of the viewport (the size of the phone screen), this made development of the rest of the screens much easier. Another issue was that many of the bootstrap examples in the documentation used syntax that would cause React to not compile correctly. For example, `<input>` tags in the bootstrap documentation are not closed, which while this may work in plain HTML, causes React not to compile. So, every time AJ used an example from the bootstrap documentation, he had to close all of these `<input>` tags manually, which was rather tedious. Also, there are many warnings in React that are being generated right now because of other syntactical errors from the bootstrap documentation. For example, the "class" attribute should be renamed to "className" in React.
 
 ## Projected Progress
 Tyler is unsure of the projected progress for Sprint 4 at the moment. His goal is to continue to hooking in the front end to the rest of the stack and expanding on the CRUD operations as they are needed. His progress for this is ultimately reliant on his team mates working on the front end. Now that Tyler has a full understanding and experience with the MERN stack, he is willing and able to help out his team mates on their tasks if needed. 
 
 Because the project is so front loaded, Dillon things the team is technically behind in progress. However, there is still a good amount of time to catch up. In terms of projected progress, it is evident now that the team’s original approximation was optimistic. The teams overall lack of experience with React and time researching how to utilize all of its features has been causing substantial loss of progress. 
+
+AJ has created and designed the front-end to look as close to Dillon's Powerpoint as possible. However, the navigation buttons do not do anything yet in the back-end. AJ may need help from Dillon for connecting the navigational buttons to the back-end so that the user screens can be clicked through. In addition, AJ is hoping to add some icons to the front-end for these navigational buttons (for example, the back button should be an arrow, not just labeled "back"). AJ will also work with Tyler and help him connect his back-end database to his user front-end.
 
 ## Update of Burndown Chart
 
@@ -36,5 +42,6 @@ Issues Created for Sprint 4:
 Tyler has been keeping up with informing his team on his progress, and often asks the team what their plans for progress are. However, he has noticed that communication between the team could be better. Keeping everyone updated with progress and schedules would allow the team to plan ahead and work together towards completing necessary tasks. Tyler plans to continue encouraging communication and offering help.  
 
 Dillon believes that it is within the team’s best interest to start working together at this point in the project. The team needs to move past the research phase and start creating product. Dillon does feel like that inability to meet due to the current pandemic has made it harder to communicate. Certain situations would be easier to resolve in person. He still has faith that the team is working their hardest and putting in their best effort to get as much production does as possible.
+
 
 ## Conclusion
