@@ -34,8 +34,7 @@ Issues Modified for Sprint 4:
 #43: Implementing treatment functionality has been extended
 
 Issues Created for Sprint 4:
-
-  : Finish POST/GET request functions for the front end. This way all of the app windows will have some form of input/output functionality.
+Finish POST/GET request functions for the front end. This way all of the app windows will have some form of input/output functionality.
 
 
 ## Teamwork Reflections
