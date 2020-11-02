@@ -63,3 +63,5 @@ Dillon believes that it is within the team’s best interest to start working to
 AJ believes that communication between the team is essential for this next sprint. Now that the front-end screens look good on mobile and web, it is important that we focus on connecting the front-end to the back-end for the user side of the application. It is clear that everyone on the team is on the same page for priorities, and we all want to get the basic functionality of the user side of the application working for this next sprint.
 
 ## Conclusion
+
+The team in the next sprint will focus on production. While research is still required, it is important for the sponsors to see results and know that their application is being worked on. While most operations are done on the back end, the sponsors still needs something tangible they can see to feel comfortable with the progress being made.
