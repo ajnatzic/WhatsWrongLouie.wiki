@@ -7,8 +7,12 @@ The GV Athletic Training team's third sprint was focused on continuing the progr
 ## Progress Reflection
 Tyler's primary goal was working on the back end to make sure the MERN stack would be functional. In the back end, he created API endpoints for the database server, created CRUD operations to edit and move data in and out of the database, and started learning React to make HTTP POST/GET requests. The HTTP requests ping the API endpoints which in turn call the CRUD operations. One visual example of Tyler's progress is within our "Manage Students" tab in the Super User interface where he got a table to dynamically fill with the list of students in the database. 
 
+Dillon spent his time creating more content for the super user side of the application. He focused on creating tables that would be easy for Tyler to import data into by simply importing an object close to a JSON. These tables are easily to sort and look through different data. To make sure this was testable, Dillon filled the database with test data. After Tyler connected the data to the page, the test data can be displayed and sorted on the tables. Dillon also spent time determining how image mapping will be used and working with Tyler about how data will be processed.
+
 ## Problems Encountered
 For Tyler, figuring out how to fully unify the MERN stack was challenging. Diving into the topic with very little knowledge of React or Routes and HTTP Requests made it very confusing at first. Tyler read a guide and watched videos on the MERN stack to better understand how everything connected and eventually figured out how to get input from the React frontend to the backend, and ultimately to the database. Now that he has at least one working example in our project, Tyler is confident he can apply the same methods for the rest of the front end. 
+
+The biggest problem that Dillon has encountered is determining how athlete customization will work. Acquiring and retrieving the data is the easy part but finding a React component that can help display a customized character is a little bit harder to determine. Once this is determined, using the athlete will be easier due to image mapping and interaction. Building a character may require building custom assets to fit our sponsors requirements but also might be outside the scope of the project.
 
 
 ## Projected Progress
@@ -26,5 +30,7 @@ Issues Created for Sprint 4:
 
 ## Teamwork Reflections
 Tyler has been keeping up with informing his team on his progress, and often asks the team what their plans for progress are. However, he has noticed that communication between the team could be better. Keeping everyone updated with progress and schedules would allow the team to plan ahead and work together towards completing necessary tasks. Tyler plans to continue encouraging communication and offering help.  
+
+Dillon believes that it is within the team’s best interest to start working together at this point in the project. The team needs to move past the research phase and start creating product. Dillon does feel like that inability to meet due to the current pandemic has made it harder to communicate. Certain situations would be easier to resolve in person. He still has faith that the team is working their hardest and putting in their best effort to get as much production does as possible.
 
 ## Conclusion
