@@ -18,6 +18,8 @@ The biggest problem that Dillon has encountered is determining how athlete custo
 ## Projected Progress
 Tyler is unsure of the projected progress for Sprint 4 at the moment. His goal is to continue to hooking in the front end to the rest of the stack and expanding on the CRUD operations as they are needed. His progress for this is ultimately reliant on his team mates working on the front end. Now that Tyler has a full understanding and experience with the MERN stack, he is willing and able to help out his team mates on their tasks if needed. 
 
+Because the project is so front loaded, Dillon things the team is technically behind in progress. However, there is still a good amount of time to catch up. In terms of projected progress, it is evident now that the team’s original approximation was optimistic. The teams overall lack of experience with React and time researching how to utilize all of its features has been causing substantial loss of progress. 
+
 ## Update of Burndown Chart
 
 
