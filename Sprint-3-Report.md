@@ -31,7 +31,8 @@ AJ has created and designed the front-end to look as close to Dillon's Powerpoin
 
 Issues Modified for Sprint 4:
 
-#43: Implementing treatment functionality has been extended
+#43 and #44: Implementing treatment functionality has been extended
+
 
 Issues Created for Sprint 4:
 
