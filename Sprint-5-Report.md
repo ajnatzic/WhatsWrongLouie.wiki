@@ -5,7 +5,7 @@ Prepared By: Tyler Hay, Dillon Viilo, AJ Natzic
 The Grand Valley Athletic Training Teams fifth sprint was an enormous pivot from development into preparing to transfer to another team after the end of the semester. All written code is given in detail comments so that the next team can will understand all the choices made by the team. All reference material and database are being prepared in a folder that will be given to the next team. Though the intended progress was meant to finish up the project by sprint 5, the team is flexible and aware enough to make the decision to pivot towards transferring over the project.
 
 ## Progress Reflection
-
+Instead of continuing development, Dillon has switched roles into making sure all the information gathered during the project is formulated into an understandable document. While the next team will certainly need to speak with the sponsors, the documentation will help alleviate any repetition that may occur. While Dillon was hoping that the team would be approached the full creation of the application, he realizes that the project was a little too ambitious for three people to do within the semester.
 
 ## Problems Encountered
  
