@@ -29,7 +29,7 @@ AJ plans to assist the team in preparing the remainder of the deliverables. Due 
 
 
 Issues Modified for Sprint 6:
-* 
+* Create Customizable Characters #52 - Dillon had to drop working on the customizable characters in order to begin preparation on a document outlining our progress on the project so far (this document will replace the final report).
 Issues Created for Sprint 6:
 * 
 
