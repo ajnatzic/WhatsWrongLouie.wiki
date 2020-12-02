@@ -27,14 +27,22 @@ AJ plans to assist the team in preparing the remainder of the deliverables. Due 
 
 ## Update of Burndown Chart
 
+![Burndown report](https://github.com/ajnatzic/WhatsWrongLouie/blob/dev/Sprint5_BDReport.PNG?raw=true)
+
+Due to the extreme change in intended/projected goals this sprint, many issues on the ZenHub board were moved to the next sprint or placed in the backlog. The first tick in the burndown chart represents the progress made with Google Sign-In (google sign-in working on the front-end and google accounts are now tied to users in the backend). The last issue was reorganizing the git repository for the next group. However, this issue will have to be moved to the next sprint as well since the code is still being polished in the repository. 
 
 Issues Modified for Sprint 6:
 * Create Customizable Characters #52 - Dillon had to drop working on the customizable characters in order to begin preparation on a document outlining our progress on the project so far (this document will replace the final report).
+* Re-organize file structure for the next group #66 - Since the team is still working on polishing up the code, the re-organiziation of the git may have to wait until the end of the next sprint. 
+
 Issues Created for Sprint 6:
-* 
+* Initial title and abstract due for feedback due by Dec 7th #70
+* Final title and abstract due Dec 9th #71
+* Lightning talk video due Dec 11th #72
+* Final report posted to wiki by Dec 16th 4 PM #73
 
 ## Teamwork Reflections
-Dillon thinks the rest of the team are doing there best to make sure this transfer goes over smoothly.  He also believes that the team has had a rough time over this last sprint. It seems the team has taken a large hit to morale from personal, professional, and scholastic life. While motivation and energy are at an all time low, the team continues to persevere to make sure the sponsors are happy with the product in the end.
+Dillon thinks the rest of the team are doing there best to make sure this transfer goes over smoothly.  He also believes that the team has had a rough time over this last sprint. It seems the team has taken a large hit to morale from personal, professional, and scholastic life. While motivation and energy are at an all-time low, the team continues to persevere to make sure the sponsors are happy with the product in the end.
 
 Tyler is satisfied with his team's initiative this sprint. The plan for handing off the project to another team drastically changed the intended and projected progress for the rest of the sprint. He sees that everyone is focused on finishing strong and playing their part to ensure that the sponsors and the next team will have an easy transition period next semester. 
 
