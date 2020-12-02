@@ -11,7 +11,7 @@ Instead of continuing development, Dillon has switched roles into making sure al
 The biggest problem for the team was realizing that the project would not be completed in full by the end. As Dillon was the liaison for the team and the sponsor, this required him to talk to the sponsors about possible solutions. After some discussion, the sponsors decided that they would be okay with a new team taking on the project next semester.  After talking with the sponsors, the team spoke with the professor about what was needed from the team to transfer the project. After receiving some instruction and suggestion from the professor, the team focused on the transfer of the project and to make it as smooth as possible. 
 
 ## Projected Progress
-
+With the end approaching, the new projected progress of the project has changed substantially. The team now must focus on the transfer of the project and having a deliverable at the end. With that current projected progress in mind, Dillon believes the team has the capability of completing the project and having something to show at the end of the semester. The team now has to make sure the information is clear and concise to make sure the transfer goes as smoothly as possible to the next team. 
 
 ## Update of Burndown Chart
 
