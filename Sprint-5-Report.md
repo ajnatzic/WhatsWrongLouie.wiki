@@ -49,3 +49,4 @@ Tyler is satisfied with his team's initiative this sprint. The plan for handing 
 AJ believes that the focus to prepare the project for a transition to the next team was a good decision, and everyone on the team has adapted to the changes regarding intended/projected progress well. 
 
 ## Conclusion
+Overall, the team has adapted well in regards to preparing the project for a transition to the next team. While the team wishes that they could implement full functionality on the app, the communication with the sponsor's has pushed us to prepare the application for a new team so that they can implement the full mini-games and features that we envisioned. 
