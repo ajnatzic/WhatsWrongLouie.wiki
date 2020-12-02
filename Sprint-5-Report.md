@@ -7,25 +7,29 @@ The Grand Valley Athletic Training Teams fifth sprint was an enormous pivot from
 ## Progress Reflection
 Instead of continuing development, Dillon has switched roles into making sure all the information gathered during the project is formulated into an understandable document. While the next team will certainly need to speak with the sponsors, the documentation will help alleviate any repetition that may occur. While Dillon was hoping that the team would be approached the full creation of the application, he realizes that the project was a little too ambitious for three people to do within the semester.
 
+Tyler's initial plan was to implement some features on the student-user front end, but due to the Holiday break and other constraints he instead focused on cleaning up code and finishing up small features in the backend. Since the project will be passed on to another team next semester, he thought it would be important to have the current state of the project have a little bugs as possible in order to make the transition smoother. This way there are little to no loose ends that the next team will have to finish, and will give the next team more time to focus on the remaining aspects of the project such as the minigames. 
+
 ## Problems Encountered
 The biggest problem for the team was realizing that the project would not be completed in full by the end. As Dillon was the liaison for the team and the sponsor, this required him to talk to the sponsors about possible solutions. After some discussion, the sponsors decided that they would be okay with a new team taking on the project next semester.  After talking with the sponsors, the team spoke with the professor about what was needed from the team to transfer the project. After receiving some instruction and suggestion from the professor, the team focused on the transfer of the project and to make it as smooth as possible. 
 
+Tyler's biggest problem this sprint was the time schedule. The holiday break, along with constraints from other classes and personal life made it difficult to sit down and work on the initial intended progress goals. To compromise for this, Tyler instead shifted focus on preparing for the project's transition by cleaning up code and commenting functions for easier readability. 
+
 ## Projected Progress
 With the end approaching, the new projected progress of the project has changed substantially. The team now must focus on the transfer of the project and having a deliverable at the end. With that current projected progress in mind, Dillon believes the team has the capability of completing the project and having something to show at the end of the semester. The team now has to make sure the information is clear and concise to make sure the transfer goes as smoothly as possible to the next team. 
+
+Tyler's projected progress will include finishing up code clean-up and organization. Tyler also plans on preparing for the final presentation and having a full deliverable ready for the project's transition to another team. With coding mainly out of the way, Tyler believe this progress will be easily achievable. 
 
 ## Update of Burndown Chart
 
 
 Issues Modified for Sprint 6:
-* Test Database Creation
-
+* 
 Issues Created for Sprint 6:
-* Production Database Creation
-* User Front End Development
-* Super User Front End Development
-* Database Integration
+* 
 
 ## Teamwork Reflections
 Dillon thinks the rest of the team are doing there best to make sure this transfer goes over smoothly.  He also believes that the team has had a rough time over this last sprint. It seems the team has taken a large hit to morale from personal, professional, and scholastic life. While motivation and energy are at an all time low, the team continues to persevere to make sure the sponsors are happy with the product in the end.
+
+Tyler is satisfied with his team's initiative this sprint. The plan for handing off the project to another team drastically changed the intended and projected progress for the rest of the sprint. He sees that everyone is focused on finishing strong and playing their part to ensure that the sponsors and the next team will have an easy transition period next semester. 
 
 ## Conclusion
