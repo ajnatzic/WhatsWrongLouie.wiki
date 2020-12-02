@@ -8,7 +8,7 @@ The Grand Valley Athletic Training Teams fifth sprint was an enormous pivot from
 Instead of continuing development, Dillon has switched roles into making sure all the information gathered during the project is formulated into an understandable document. While the next team will certainly need to speak with the sponsors, the documentation will help alleviate any repetition that may occur. While Dillon was hoping that the team would be approached the full creation of the application, he realizes that the project was a little too ambitious for three people to do within the semester.
 
 ## Problems Encountered
- 
+The biggest problem for the team was realizing that the project would not be completed in full by the end. As Dillon was the liaison for the team and the sponsor, this required him to talk to the sponsors about possible solutions. After some discussion, the sponsors decided that they would be okay with a new team taking on the project next semester.  After talking with the sponsors, the team spoke with the professor about what was needed from the team to transfer the project. After receiving some instruction and suggestion from the professor, the team focused on the transfer of the project and to make it as smooth as possible. 
 
 ## Projected Progress
 
