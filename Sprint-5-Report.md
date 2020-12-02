@@ -26,5 +26,6 @@ Issues Created for Sprint 6:
 * Database Integration
 
 ## Teamwork Reflections
+Dillon thinks the rest of the team are doing there best to make sure this transfer goes over smoothly.  He also believes that the team has had a rough time over this last sprint. It seems the team has taken a large hit to morale from personal, professional, and scholastic life. While motivation and energy are at an all time low, the team continues to persevere to make sure the sponsors are happy with the product in the end.
 
 ## Conclusion
