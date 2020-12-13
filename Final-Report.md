@@ -14,6 +14,8 @@ One of the main elements of this project was having the application be easily ac
 
 ## React Front-end Application
 
+The front-end components of the web application are developed using Node.Js and React. React allows data to be injected dynamically into html templates and filtered based on existing functions. The front-end application is designed as a two page site. One page is the student side and the other side is the professor side. Both use a main function that navigates to other components. These components can be used interchangeably within other functions. React functions and components handle the navigation through the app while keeping it all on one page. The front end uses data from MongoDB to exchange information back and forth using fetch and post data. When the data is received it is translated into information for both sides using React components. Each page also holds its own information so that it can change on the fly without having to call the database for information. For example, switching from one view to another view does not always require a database call, it sometimes is just a context switch within the program. The application also uses a variety of different pre-existing libraries to make functionality easier to implement.
+
 ## UI Design
 
 ## Database Implementation
