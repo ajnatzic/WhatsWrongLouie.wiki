@@ -1,9 +1,15 @@
 # Abstract
+What’s Wrong with the Lakers is a web application designed to educate injury evaluation to aspiring Athletic Trainers. The purpose of the application is to teach students what to do when a medical situation occurs in a fun, gamified way. Professors will enter custom scenarios into the application that the students will then solve for virtual athletes. The students must apply the training received in their classes to heal their virtual athletes. This project was developed using a MongoDB database with Mongoose schemas, with support from the React framework and Bootstrap libraries for the user interface. In addition, Adobe Illustrator and SVGator is used for animations.
 
 # Introduction
+Due to an unfinished product this is the projected idea of the project: The web application is currently designed to be used by the instructors and students in an introductory Athletic Training course at Grand Valley State University. Students in the course could go to the hosted website and log into the React based application using their GVSU/Google email accounts. Upon logging in, the Google account data is passed to the MongoDB database to see if a player account exists under that google account. If it's the student's first sign in, a new player account is created and saved in the database. If a returning player is logging in, then their associated game data (athlete roster, ongoing scenarios, and reference notes) will be available to continue using from the database. Students within the application are the players or "standard users". They will have access to the player UI where they can experience the game loop and practice evaluating injuries. Instructors within the application act as "super users". They will have access to a the player UI, along with a different UI where they can create new scenarios, edit existing scenarios, and check the progress of their students. 
 
-# Architecture Overview
+Players will follow a game loop where they can create a roster of customized athletes who will experience injuries in various scenarios. Using their knowledge from the Athletic Training course, the players will evaluate the athletes' injuries to the best of their abilities by completing a series of minigames that follow the HOPRS injury evaluation method. After completing the minigames and evaluating the injuries, the players can select the best treatment for the athlete and complete the scenarios. Each minigame in the series will follow one portion of the HOPRS injury evaluation method: History, Observation, Palpations, Range of Motion, and Special Treatment. As players progress through the minigames, they will receive feedback that will tell them whether they are currently correct in their evaluations or not. Players can redo each minigame if they are unsure of their initial answers. 
 
+# MERN Architecture Overview
+One of the main elements of this project was having the application be easily accessible from any device with a internet browser. This web application needed to accept user data from a web based framework so that it could be stored, displayed, or compared with prestored game data. The MERN stack fit the criteria needed and made most if not all aspects of the project feasible. The web application can  be divided into two main parts: The back-end server and the front-end web client. The diagram below symbolizes the stack in our project. 
+
+![Architecture Diagram](https://github.com/ajnatzic/WhatsWrongLouie/blob/bug/Sprint%204%20Architecture.PNG)
 ## Node.js Server 
 
 ## React Front-end Application
@@ -23,6 +29,7 @@
 ## AJ Natzic
 
 ## Tyler Hay
+Before the semester, Tyler had little to no experience in web development or full-stack development in general. He used this project as an opportunity to self-teach himself both of these topics in order to complete tasks necessary for the project. Tyler had the opportunity to create the project's back-end server using NodeJS, work with his team members on front-end tasks in React, learn how to use HTTP requests to get and post data to and from the database using NodeJS, and created schema objects to enforce consistent data formats within the database. All in all, Tyler has experienced technical growth in every region of the project's stack and will continue to use this newfound knowledge in his newly accepted position as an associate software developer.
 
 # Software Engineering Code of Ethics and Professional Practice
 
