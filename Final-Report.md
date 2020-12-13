@@ -76,7 +76,7 @@ Before the semester, Tyler had little to no experience in web development or ful
 
 **1.07. Consider issues of physical disabilities, allocation of resources, economic disadvantage, and other factors that can diminish access to the benefits of the software.**
 
- - In the feasibility report and after numerous meetings with our sponsors, we determined that the best way for this application to be developed would be through a web application. Most students can access the application through their smartphone, or if they do not have a smartphone available to them, a university computer on campus. Professors also have access to university computers to access the superuser side of the application. 
+ - After numerous meetings with our sponsors, we determined that the best way for this application to be developed would be through a web application. Most students can access the application through their smartphone, or if they do not have a smartphone available to them, a university computer on campus. Professors also have access to university computers to access the superuser side of the application. 
 
 **1.08. Be encouraged to volunteer professional skills to good causes and contribute to public education concerning the discipline.**
 	
