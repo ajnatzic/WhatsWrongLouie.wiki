@@ -96,7 +96,7 @@ Before the semester, Tyler had little to no experience in web development or ful
  - We found that this part of the code of ethics easy to follow, as none of us tried to influence each other into breaking any part of the code. 
 
 **8.09. Recognize that personal violations of this Code are inconsistent with being a professional software engineer.**
- - The team realizes that violating any of these principles it is inconsistent with being a professional software engineer. This was made clear from the beginning when we created the feasibility report. 
+ - The team realizes that violating any of these principles it is inconsistent with being a professional software engineer. This was made clear from the beginning when we noted this principle in the prospectus.
 
 
 # Teamwork Reflection
