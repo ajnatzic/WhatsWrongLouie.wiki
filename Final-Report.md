@@ -38,6 +38,7 @@ User data and game data are stored within a MongoDB Atlas cloud-based database. 
 # Repository Organization and Management
 
 # Primary Research
+The team spent a lot of time researching because no one on the team had ever designed a game from scratch. The main categories of research was learning React, MongoDB and how the game loop would be implemented.
 ## React Research
 ## MongoDB Implementation
 ## Mini-game
