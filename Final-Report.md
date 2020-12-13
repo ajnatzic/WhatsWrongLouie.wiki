@@ -40,6 +40,7 @@ Before the semester, Tyler had little to no experience in web development or ful
 # Software Engineering Code of Ethics and Professional Practice
 
 # Teamwork Reflection
+The team met with each other and the sponsor weekly, sometime bi-weekly. Because of the frequent communications, the team was able to communicate with each other every week what they were working on. The team used Slack, Discord and Zoom to facilitate all the communications. However, because the project had three distinct sections to work among three teammates, it was easy for us to focus on our own section. This had its own pros and cons. Because Tyler worked the backend, he communicated with AJ and Dillon the most. Because of this, AJ and Dillon rarely interacted. Morale also needs to be mentioned as the pandemic and election happening at the same time during the semester created distractions to the team’s concentration and communications. The team used Harvest to track our hours as we did the project.
 
 # Conclusion
 
