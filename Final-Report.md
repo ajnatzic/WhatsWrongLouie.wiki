@@ -43,7 +43,7 @@ The team spent a lot of time researching because no one on the team had ever des
 All the team members participated in some form of research of Reach. Some team members were learning how to use React for the first time while other were refamiliarizing themselves with the material. This included everything from watching tutorials online to reading documentation to reading libraires the team wanted to use for the project. Dillon had to research how to create effective forms and tables that would be easily sortable. 
 ## MongoDB Implementation
 ## Mini-game
-
+Implementing the mini-games using React and MongoDB was different than other research. The team had to learn more about Athletic Training and what goes into their curriculum. The team had to learn the HOPRS method, different forms of range of motion tests and how treatment works exactly. This expert knowledge was required to implement the games properly. This is  how the decision to have a professor side of the application was made because it would be impossible for a programmer to design every aspect of scenarios. Dillon began researching and developing scalable vector graphs that looked like athlete avatars that could be posable, customizable and animatable. SVGs have a mailable property that makes them animatable with html if they are given the proper directions.
 
 # Areas of Technical Growth
 
