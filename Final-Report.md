@@ -66,6 +66,39 @@ Before the semester, Tyler had little to no experience in web development or ful
 
 # Software Engineering Code of Ethics and Professional Practice
 
+**1.01. Accept full responsibility for their own work.**
+
+ - We were able to ensure that everyone on the team had accepted full responsibility for their own work by reporting what we did in each sprint report. In addition, changes that were pushed to each branch can be easily seen in each commit. 
+
+**1.03. Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish the quality of life, diminish privacy or harm the environment. The ultimate effect of the work should be to the public good.**
+
+ - Each team member pushed what they believed to be the best implementation of each feature. In addition, if a feature that was pushed was found not to be up to specifications, the feature was undone from the repository. 
+
+**1.07. Consider issues of physical disabilities, allocation of resources, economic disadvantage, and other factors that can diminish access to the benefits of the software.**
+
+ - In the feasibility report and after numerous meetings with our sponsors, we determined that the best way for this application to be developed would be through a web application. Most students can access the application through their smartphone, or if they do not have a smartphone available to them, a university computer on campus. Professors also have access to university computers to access the superuser side of the application. 
+
+**1.08. Be encouraged to volunteer professional skills to good causes and contribute to public education concerning the discipline.**
+	
+**3.02. Ensure proper and achievable goals and objectives for any project on which we work or propose.**
+ - Throughout the project, we set goals for ourselves to finish each of our own features of the project. When these goals were not met, we scaled back and attempted to implement features based on what we believed we could implement. 
+
+**3.07. Strive to fully understand the specifications for software on which we work.**
+ - Each team member made sure to fully research the part of the application that they were working on. By attending sprint meetings with the sponsors and researching on our own time, we were able to understand the specifications of the software.
+
+**3.12. Work to develop software and related documents that respect the privacy of those who will be affected by that software.**
+ - For this application, we used Google Sign-In to extract relevant information that would be needed to register the student on our database. We made sure to only take the bare minimum user information that we would need for the database registration (name and email).
+
+**3.13. Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized**
+ - By using Google Sign-In, we felt that this would be the most ethical and accurate way to obtain the information that we needed in order to register the student/professor. 
+
+**8.08. Professional Software Engineers should not influence others to undertake any action that involves a breach of this Code.**
+ - We found that this part of the code of ethics easy to follow, as none of us tried to influence each other into breaking any part of the code. 
+
+**8.09. Recognize that personal violations of this Code are inconsistent with being a professional software engineer.**
+ - The team realizes that violating any of these principles it is inconsistent with being a professional software engineer. This was made clear from the beginning when we created the feasibility report. 
+
+
 # Teamwork Reflection
 The team met with each other and the sponsor weekly, sometime bi-weekly. Because of the frequent communications, the team was able to communicate with each other every week what they were working on. The team used Slack, Discord and Zoom to facilitate all the communications. However, because the project had three distinct sections to work among three teammates, it was easy for us to focus on our own section. This had its own pros and cons. Because Tyler worked the backend, he communicated with AJ and Dillon the most. Because of this, AJ and Dillon rarely interacted. Morale also needs to be mentioned as the pandemic and election happening at the same time during the semester created distractions to the team’s concentration and communications. The team used Harvest to track our hours as we did the project.
 
