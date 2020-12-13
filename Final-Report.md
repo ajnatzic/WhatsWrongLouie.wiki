@@ -38,6 +38,10 @@ User data and game data are stored within a MongoDB Atlas cloud-based database. 
 # Repository Organization and Management
 
 # Primary Research
+## React Research
+## MongoDB Implementation
+## Mini-game
+
 
 # Areas of Technical Growth
 
