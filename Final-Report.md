@@ -27,6 +27,7 @@ The front-end components of the web application are developed using Node.Js and 
 # Areas of Technical Growth
 
 ## Dillon Viilo
+Dillon was the only one on the team that came in with React experience and web design experience. Because Dillon already had experience with MongoDB and React, Tyler wanted to work on back end and AJ wanted to do front end, Dillon saw his opportunity to learn higher level React components and implement them. Dillon was able to experiment with different React components while designing some of his own. Through discussions with Tyler, Dillon was able to create forms that would best fit his need with communication with the database. Dillon also had to go more in depth with database design and had to make it so it can be explained to the rest of the team and the class. During this process, he also learned how to create and animate scalable vector graphs (SVGs) which is something he did not get a chance to do through his college education.
 
 ## AJ Natzic
 
