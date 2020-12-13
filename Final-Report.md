@@ -69,7 +69,7 @@ Once the team realized they were not able to complete the project on time, they 
 ## Words of Wisdom 
 Honesty is the best policy. Always be honest with your team, your sponsors and yourself. If you are struggling with something, swallow your pride and ask for help. If you have a question about the project, ask the professor or the sponsor sooner than later. If you need to spend time researching something, let the team know. Its better to spend time researching than spinning your wheels and getting nothing done. Be careful of the sum-cost fallacy, if something needs to be let go to make sure the project gets done, drop it sooner than later. You can always come back later to it if possible, but you can’t get back time that you lost. Some technical advice would be to read the React documentation and watch a tutorial online. Even if you’re seasoned in React, it doesn’t hurt to brush up on your skills. There are plenty of amazing tutorials online that can help pros and novices alike. It would be suggested to watch this with your team as well so that everyone is on the same page.
 
-
+Make the most out of the Feasibility Study in the beginning of the semester. There was a lot more time spent researching than anticipated because we lacked experience in most places within the stack. Use that time efficiently to find your role in the group, write out code for ideas to see if it would be feasible in the project, and study the transfer document and past progress this team has achieved. There may be ideas we have designed that could be better with fresh eyes and more experience. 
 
 
 
