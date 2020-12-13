@@ -45,6 +45,7 @@ Before the semester, Tyler had little to no experience in web development or ful
 ## Major Challenges Encountered
 
 ## Future Work
+Once the team realized they were not able to complete the project on time, they proceeded to focus all their attention on transferring the project to another team. This required that the foundation of the project be priority until the end. Because of this, the next team will need to complete the mini games using the foundation that we provided. It is important for the next team to realize that the mini-games need to be designed in mind that the professors have to customize new scenarios. The 6 mini-games they need to design are one for each of the HOPRS method and a treatment minigame. Of these mini-games, only 3 or 4 of them require more time and effort than others. This goes into more depth in the transfer document. This application is currently being designed for the beginner course. Once the mini-games are designed, the team can move onto how this would be used in a more casual or higher level mode. 
 
 ## Words of Wisdom 
 
