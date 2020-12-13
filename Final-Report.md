@@ -40,6 +40,7 @@ User data and game data are stored within a MongoDB Atlas cloud-based database. 
 # Primary Research
 The team spent a lot of time researching because no one on the team had ever designed a game from scratch. The main categories of research was learning React, MongoDB and how the game loop would be implemented.
 ## React Research
+All the team members participated in some form of research of Reach. Some team members were learning how to use React for the first time while other were refamiliarizing themselves with the material. This included everything from watching tutorials online to reading documentation to reading libraires the team wanted to use for the project. Dillon had to research how to create effective forms and tables that would be easily sortable. 
 ## MongoDB Implementation
 ## Mini-game
 
