@@ -79,6 +79,8 @@ Before the semester, Tyler had little to no experience in web development or ful
  - After numerous meetings with our sponsors, we determined that the best way for this application to be developed would be through a web application. Most students can access the application through their smartphone, or if they do not have a smartphone available to them, a university computer on campus. Professors also have access to university computers to access the superuser side of the application. 
 
 **1.08. Be encouraged to volunteer professional skills to good causes and contribute to public education concerning the discipline.**
+ 
+ - Through this application, we attempted to educate athletic training students using material that matches as closely to the material learned in class as possible. We realized that in order to test students on their knowledge and contribute to their education in the best way possible, experts would have to input their own custom scenarios.
 	
 **3.02. Ensure proper and achievable goals and objectives for any project on which we work or propose.**
  - Throughout the project, we set goals for ourselves to finish each of our own features of the project. When these goals were not met, we scaled back and attempted to implement features based on what we believed we could implement. 
